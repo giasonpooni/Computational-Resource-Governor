@@ -4,11 +4,48 @@
 
 [Run](#install-and-run) · [Reservation API](#reservation-api-02) · [Research profile](#research-profile) · [Limits](docs/SCOPE.md)
 
-## Notation Systems
+## Organization
+
+**Notation Systems Inc** is a scientific computing and systems engineering company developing computational instruments, software, and interactive environments for understanding and building physical and virtual systems.
+
+Its development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation, and execution, from materials and machines to interactive worlds.
+
+As the parent organization, it operates through three divisions:
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics, world building, interactive environments, and gameplay simulation |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication, and production systems |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials, and simulation |
+
+**Repository role:** **Notation Systems Inc**. YWIR provides experimental admission and settlement of declared inference-token budgets. It is shared computational resource infrastructure for future scientific and interactive workloads. Domain engines retain scientific claims and physical decisions; budget receipts establish budget decisions rather than model validity, live model execution, or machinery authority.
+
+[Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) · [Diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md) · [Stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
+
+An experimental runtime for admission and settlement of inference-token budgets.
+It evaluates caller-declared proposals, reuse opportunities and yield observations
+against explicit departmental budgets, then returns a decision and receipt.
+
+Short name **YWIR**. The reusable library import is `ywir`.
+
+The package owns the budget decision. Scientific claims and physical decisions
+remain with their domain engines. It does not run a language model, measure
+semantic quality independently or control machinery.
+
+The [observation-design admission adapter](docs/OBSERVATION_DESIGN_ADMISSION.md)
+binds deterministic token advice to a retained EDSPT selection for Notations
+Engineering Terminal's existing CIW runtime. Observation costs stay with EDSPT;
+the adapter evaluates explicit inference-token declarations and cannot reserve
+or spend a live budget.
+
+**In development.** Checked-in results are scoped development samples. See
+[development status](docs/DEVELOPMENT.md).
+
+## Instrument role
 
 **Frontier Tooling and Instrumentation for Digital Futures.** We develop computational instruments and operational tooling connecting scientific methods, specialist computation and human expertise.
 
-[Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates supported workflows. YWIR / `ywir` owns local budget decisions, not scientific claims, physical decisions or model execution. Cartesian Graphics develops interactive worlds, simulation technology and digital IP with separate creative state and approval. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
+[Notations Systems Terminal](https://github.com/atomtrapping/Notations-Systems-Terminal) coordinates supported workflows. YWIR / `ywir` owns local budget decisions, not scientific claims, physical decisions or model execution. Notations Gaming develops interactive worlds, simulation technology and digital IP with separate creative state and approval. [Current organization](#organization).
 
 **In development.** Checked-in results are scoped samples. The runtime evaluates caller-declared proposals, reuse opportunities and yield observations against departmental budgets; it does not independently measure semantic quality or demonstrate globally optimal yield. See [development status](docs/DEVELOPMENT.md).
 
@@ -76,7 +113,7 @@ Similarity, rank delta and glue are declared observations. The package neither e
 Python 3.12/3.13; uv is supported:
 
 ```sh
-git clone https://github.com/giasonpooni/Notations-Yield-Weighted-Runtime.git
+git clone https://github.com/atomtrapping/Notations-Yield-Weighted-Runtime.git
 cd Notations-Yield-Weighted-Runtime
 uv run --python 3.13 python examples/quickstart.py
 uv run --python 3.13 python examples/mill_token_gate.py
@@ -101,7 +138,7 @@ The quickstart writes `results/quickstart.md`.
 
 Report tokens, time, monetary cost and scientific/creative acceptance separately. Do not treat a declared rank delta as Shannon information gain or a budget receipt as evidence of maximum free-energy yield. Exact caching, heuristic reuse and new measurement are different operations.
 
-[Research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md). Telemetry, GPU execution and language-model routing require separate implementations; none is installed here.
+[Historical research protocol](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md). Telemetry, GPU execution and language-model routing require separate implementations; none is installed here.
 
 ## Scope, compatibility and licence
 
