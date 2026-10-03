@@ -16,7 +16,7 @@ As the parent organization, it operates through three divisions:
 
 **Repository role:** **Notation Systems Inc**. YWIR provides experimental admission and settlement of declared inference-token budgets. It is shared computational resource infrastructure for future scientific and interactive workloads. Domain engines retain scientific claims and physical decisions; budget receipts establish budget decisions rather than model validity, live model execution, or machinery authority.
 
-[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md) · [Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
+[Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) · [Diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md) · [Stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
 
 An experimental runtime for admission and settlement of inference-token budgets.
 It evaluates caller-declared proposals, reuse opportunities and yield observations
@@ -131,7 +131,7 @@ Python 3.12 or 3.13. [uv](https://docs.astral.sh/uv/) is the
 supported runner; a plain virtual environment also works.
 
 ```bash
-git clone https://github.com/giasonpooni/Yield-Weighted-Inference-Runtime.git
+git clone https://github.com/atomtrapping/Notations-Yield-Weighted-Runtime.git
 cd Yield-Weighted-Inference-Runtime
 uv run --python 3.13 python examples/quickstart.py
 uv run --python 3.13 python examples/mill_token_gate.py
