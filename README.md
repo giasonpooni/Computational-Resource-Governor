@@ -2,15 +2,19 @@
 
 ## Organization
 
-**Notation Systems Inc** is the parent organization. Its operating divisions are:
+**Notation Systems Inc** is a scientific computing and systems engineering company developing computational instruments, software, and interactive environments for understanding and building physical and virtual systems.
+
+Its development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation, and execution, from materials and machines to interactive worlds.
+
+As the parent organization, it operates through three divisions:
 
 | Division | Focus |
 | --- | --- |
-| **Notations Gaming** | Games and interactive worlds |
-| **Notations Manufacturing** | Industrial design, materials, and manufacturing systems |
-| **Notations Laboratories** | Research, scientific computing, simulation, and experimental validation |
+| **Notations Gaming** | Games, graphics, world building, interactive environments, and gameplay simulation |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication, and production systems |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials, and simulation |
 
-**Repository role:** **Notation Systems Inc** supports shared inference budget and admission infrastructure.
+**Repository role:** **Notation Systems Inc**. YWIR provides experimental admission and settlement of declared inference-token budgets. It is shared computational resource infrastructure for future scientific and interactive workloads. Domain engines retain scientific claims and physical decisions; budget receipts establish budget decisions rather than model validity, live model execution, or machinery authority.
 
 [Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md) · [Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
 
