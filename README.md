@@ -1,4 +1,4 @@
-# Notations Yield-Weighted Runtime
+# Computational Resource Governor
 
 **Evaluate inference-token proposals and retain explicit reservation, settlement and reuse decisions.**
 
